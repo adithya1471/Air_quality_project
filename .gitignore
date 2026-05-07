@@ -1,0 +1,18 @@
+# PlatformIO build output — never commit
+.pio/
+
+# Compiled binaries — attach to GitHub Releases
+*.bin
+*.elf
+*.map
+
+# macOS junk
+.DS_Store
+__MACOSX/
+
+# Backup files
+data/index_backup.html
+
+# Node.js
+remote_backend/node_modules/
+remote_backend/.env
